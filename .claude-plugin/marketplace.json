@@ -1,0 +1,14 @@
+{
+  "name": "compact-guard-marketplace",
+  "description": "대화 압축(compact) 전에 대화 기록을 백업하고, 압축 직후 작업 상태를 다시 넣어 주는 compact-guard 플러그인 (Windows 전용)",
+  "owner": {
+    "name": "kjm132912"
+  },
+  "plugins": [
+    {
+      "name": "compact-guard",
+      "description": "압축 전 대화 백업 + 작업 상태 추출/재주입 + 오래된 백업 자동 정리 (Windows 전용)",
+      "source": "./plugins/compact-guard"
+    }
+  ]
+}

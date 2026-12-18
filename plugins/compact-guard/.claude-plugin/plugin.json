@@ -1,0 +1,11 @@
+{
+  "name": "compact-guard",
+  "version": "0.1.0",
+  "description": "압축 전 대화 백업 + 작업 상태 추출/재주입 + 오래된 백업 자동 정리 (Windows 전용, Python 3.8+ 필요)",
+  "author": {
+    "name": "kjm132912"
+  },
+  "homepage": "https://github.com/kjm132912/compact-guard-hook",
+  "repository": "https://github.com/kjm132912/compact-guard-hook",
+  "license": "MIT"
+}

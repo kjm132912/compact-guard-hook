@@ -1,0 +1,28 @@
+{
+  "description": "compact-guard: 압축 전 백업 + 작업 상태 재주입 (Windows 전용)",
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/precompact_backup.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/sessionstart_restore.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
